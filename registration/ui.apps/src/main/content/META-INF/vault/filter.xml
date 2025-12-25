@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/apps/registration/clientlibs"/>
+    <filter root="/apps/registration/components"/>
+    <filter root="/apps/registration/i18n"/>
+</workspaceFilter>

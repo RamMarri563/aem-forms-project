@@ -1,0 +1,3 @@
+{
+  "sling.filter.pattern": "/content/registration/.*?/(category-page|product-page)"
+}
