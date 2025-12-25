@@ -14,12 +14,12 @@
  |  limitations under the License.
 --><project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
   <modelVersion>4.0.0</modelVersion>
-  <groupId>com.company</groupId>
+  <groupId>com.studentprofile</groupId>
   <artifactId>registration</artifactId>
   <packaging>pom</packaging>
   <version>1.0.0-SNAPSHOT</version>
-  <name>Registration Project</name>
-  <description>Registration Project</description>
+  <name>Forms Registration Project</name>
+  <description>Forms Registration Project</description>
   <modules>
     <module>all</module>
     <module>core</module>
@@ -30,13 +30,7 @@
     <module>ui.content</module>
     <module>it.tests</module>
     <module>dispatcher</module>
-    <module>dispatcher.ams</module>
-    <module>dispatcher.cloud</module>
-    <module>ui.frontend.general</module>
-    <module>ui.frontend.angular</module>
-    <module>ui.frontend.react</module>
     <module>ui.tests</module>
-    <module>ui.frontend.react.forms.af</module>
   </modules>
   <properties>
     <aem.host>localhost</aem.host>
@@ -48,13 +42,13 @@
     <vault.user>admin</vault.user>
     <vault.password>admin</vault.password>
     <frontend-maven-plugin.version>1.12.0</frontend-maven-plugin.version>
-    <core.wcm.components.version>2.21.2</core.wcm.components.version>
-    <bnd.version>5.1.2</bnd.version>
+    <core.wcm.components.version>2.28.0</core.wcm.components.version>
+    <bnd.version>6.4.0</bnd.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-    <aem.sdk.api>SDK_VERSION</aem.sdk.api>
-    <aemanalyser.version>1.4.10</aemanalyser.version>
-    <componentGroupName>Registration Project</componentGroupName>
+    <aem.sdk.api>2025.12.23862.20251217T163328Z-251200</aem.sdk.api>
+    <aemanalyser.version>1.6.6</aemanalyser.version>
+    <componentGroupName>Forms Registration Project</componentGroupName>
   </properties>
   <build>
     <plugins>
@@ -93,8 +87,8 @@
                   <version>[3.3.9,)</version>
                 </requireMavenVersion>
                 <requireJavaVersion>
-                  <message>Maven must be executed with a Java 8 JRE or higher.</message>
-                  <version>1.8.0</version>
+                  <message>Maven must be executed with a Java 11 JRE or higher.</message>
+                  <version>11</version>
                 </requireJavaVersion>
               </rules>
             </configuration>
@@ -106,8 +100,7 @@
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
         <configuration>
-          <source>1.8</source>
-          <target>1.8</target>
+          <release>11</release>
         </configuration>
       </plugin>
     </plugins>
@@ -274,7 +267,7 @@ Bundle-DocURL:
           <groupId>org.apache.jackrabbit</groupId>
           <artifactId>filevault-package-maven-plugin</artifactId>
           <extensions>true</extensions>
-          <version>1.1.6</version>
+          <version>1.3.6</version>
           <configuration>
             <filterSource>src/main/content/META-INF/vault/filter.xml</filterSource>
             <validatorsSettings>
@@ -305,7 +298,7 @@ Bundle-DocURL:
         <plugin>
           <groupId>com.day.jcr.vault</groupId>
           <artifactId>content-package-maven-plugin</artifactId>
-          <version>1.0.2</version>
+          <version>1.0.6</version>
           <configuration>
             <targetURL>http://${aem.host}:${aem.port}/crx/packmgr/service.jsp</targetURL>
             <failOnError>true</failOnError>
@@ -560,7 +553,7 @@ Bundle-DocURL:
       <dependency>
         <groupId>io.wcm</groupId>
         <artifactId>io.wcm.testing.aem-mock.junit5</artifactId>
-        <version>5.1.2</version>
+        <version>5.5.4</version>
         <scope>test</scope>
         <exclusions>
           <exclusion>

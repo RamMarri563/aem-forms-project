@@ -3,4 +3,4 @@
     jcr:primaryType="cq:Component"
     jcr:title="Embed"
     sling:resourceSuperType="core/wcm/components/embed/v2/embed"
-    componentGroup="Registration Project - Content"/>
+    componentGroup="Forms Registration Project - Content"/>

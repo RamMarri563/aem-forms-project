@@ -3,4 +3,4 @@
     jcr:primaryType="cq:Component"
     jcr:title="Button"
     sling:resourceSuperType="core/wcm/components/button/v2/button"
-    componentGroup="Registration Project - Content"/>
+    componentGroup="Forms Registration Project - Content"/>

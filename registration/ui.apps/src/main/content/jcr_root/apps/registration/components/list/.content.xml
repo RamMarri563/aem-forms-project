@@ -4,4 +4,4 @@
     jcr:title="List"
     sling:resourceSuperType="core/wcm/components/list/v3/list"
     teaserDelegate="registration/components/teaser"
-    componentGroup="Registration Project - Content"/>
+    componentGroup="Forms Registration Project - Content"/>
